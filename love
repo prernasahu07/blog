@@ -1,0 +1,43 @@
+<!-- article -->
+                            <div class="grid-item">
+                                <article class="article">
+                                    <div class="card">
+                                        <div class="overflow-img">
+                                            <a href="#">
+                                                <img src="./assets/img8.jpg" class="img-fluid" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="card-body text-center px-1">
+                                            <a href="#" class="text-title display-1 text-dark">
+                                                DATE= 11/01/2024
+                                                mai ghar se wapas jaa rahi hu bhubaneswar train se , ek larka hai ere pass train me ek hi jagah seat hai uff kudraat ne kya fursat se isse banaya hai....ye apne family ke saath puri ghumne jaa raha 
+                                                hai...iske cousins itna halla kar rahe hai na my god chote chote hai coming to him...uff yaar iska jitna tariff karu utna kam hai his shaped beard, his cute smile iske ek smile par laakho kurbaan, his name is Mehul.
+                                                his body is just wow...wo abhi abhi mere pass wale seat se dusre seat par chala gaya kya yaar itna sexy banda kyu jaa raha hai ruk jaa o dil deewana...mai ro dungi bata rahi hu. chala gaya mehul mere armaano par paani fek kar
+                                                i hate him jao goodbye
+                                                <html>
+                                                    <head>
+                                                        <meta charset="utf-8">
+                                                        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+                                                        <title></title>
+                                                        <meta name="description" content="">
+                                                        <meta name="viewport" content="width=device-width, initial-scale=1">
+                                                        <link rel="stylesheet" href="">
+                                                    </head>
+                                                    <body>
+                                                        <!--[if lt IE 7]>
+                                                            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
+                                                        <![endif]-->
+                                                        
+                                                        <script src="" async defer></script>
+                                                    </body>
+                                                </html>
+                                            </a>
+                                            <p class="secondary-title text-secondary display-3">
+                                                <span><i class="far fa-clock text-primary"></i> Clock Sat 28, 2023</span>
+                                                <span><i class="far fa-comments text-primary"></i> 12</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                         <!-- .article -->
